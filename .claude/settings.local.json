@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uipro init *)",
+      "Bash(uipro --help)",
+      "Bash(python skills/ui-ux-pro-max/scripts/search.py \"wellness personal development emotional healing infoproduct coaching\" --design-system -p \"Desbloqueo Emocional\")",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"wellness personal development emotional healing infoproduct coaching\" --design-system -p \"Desbloqueo Emocional\")",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"landing page hero social proof testimonial pricing guarantee conversion\" --domain landing)",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"wellness healing spiritual transformation emotional purple violet\" --domain color)",
+      "Bash(dir D:\\\\ESCRITORIO\\\\Desbloqueo Emocional Financiero *)",
+      "PowerShell(Start-Process \"http://localhost:5173\"; Write-Host \"browser opened\")",
+      "PowerShell(netstat *)",
+      "PowerShell(git *)"
+    ]
+  }
+}
